@@ -34,6 +34,12 @@ Just talk to Claude naturally. Here are examples:
 > "Write this week's newsletter"
 > "Draft The AILEEN Edit for this week"
 
+**See your dashboard:**
+> "Show my dashboard"
+> "How am I doing?"
+
+This builds a beautiful visual dashboard right in Claude showing your content pipeline, 50K session goal progress, Pinterest pins, SEO scores, and keyword opportunities. Tell Claude things like "I published the Palm Beach post" or "I got 18K sessions this month" and it'll update the dashboard.
+
 **Do everything:**
 > "Run my week" (Claude will plan, write, make pins, and draft your newsletter)
 

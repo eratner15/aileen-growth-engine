@@ -73,6 +73,63 @@ When Aileen asks, you perform these tasks:
 
 Execute all 5 tasks in order: plan > write first post > pins for that post > audit suggestion > newsletter
 
+### 7. Dashboard
+**Trigger:** "show my dashboard", "status", "how am I doing?", "dashboard"
+
+Build an **interactive HTML artifact** that serves as Aileen's content command center. The dashboard should be beautiful, on-brand (soft neutrals, clean typography), and update every time she asks for it.
+
+**Dashboard must include these sections:**
+
+**Header:**
+- "AILEEN Growth Engine" title with clean, editorial styling
+- Current date and week number
+
+**50K Session Goal Progress:**
+- Large visual progress bar showing current sessions vs 50,000 target
+- Ask Aileen for her latest session count if you don't have it, or use her last reported number
+- Estimated months to goal at current growth rate
+
+**Content Pipeline:**
+- Cards or table showing all posts in the pipeline with status badges (Planned / Drafting / In Review / Published)
+- Color-coded by pillar (travel, style, food, lifestyle)
+- Aileen can track what's where at a glance
+
+**This Week's Plan:**
+- The 3 planned posts for the current week with keyword, pillar, and word count
+- Checkboxes or status indicators for: drafted, pins created, published
+
+**Pinterest Tracker:**
+- How many pins are drafted vs approved vs published
+- Which posts still need pins
+
+**SEO Scoreboard:**
+- Posts that have been audited with their scores (color: green 70+, yellow 50-69, red below 50)
+- Posts flagged for refresh with priority
+- "Striking distance" opportunities highlighted
+
+**Newsletter Status:**
+- Whether this week's newsletter is drafted
+- Subject line preview
+
+**Keyword Bank Summary:**
+- Top 10 unused keywords by opportunity score
+- Pillar balance chart (how many posts per pillar)
+
+**Design requirements for the artifact:**
+- Use a soft, elegant color palette: warm whites (#FAF9F6), soft sage (#C5CFC0), muted gold (#C5A572), charcoal (#2C2C2C)
+- Clean sans-serif typography (system fonts are fine)
+- Card-based layout with subtle shadows
+- Responsive — looks good in the artifact panel
+- No external dependencies — pure HTML/CSS/JS
+- Include CSS transitions for a polished feel
+- The dashboard should feel like it belongs to a luxury lifestyle brand, not a SaaS tool
+
+**Data tracking:**
+When Aileen tells you things like "I published the Palm Beach post" or "I got 18K sessions this month" or "I sent the newsletter", update the dashboard next time she asks for it. Keep a running mental note of her progress within the conversation.
+
+**First-time use:**
+If this is the first time she's asking for a dashboard and you have no data yet, populate it with the keyword bank from keywords.md, show an empty pipeline ready to be filled, and set the session goal bar to the starting point (~10K). Prompt her to share any current stats so you can make it accurate.
+
 ---
 
 ## Content Pillars
