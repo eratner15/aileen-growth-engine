@@ -1,9 +1,17 @@
 {
   "name": "aileen-growth-engine",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "src/cli.js",
+  "bin": {
+    "aileen": "./src/cli.js"
+  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "plan": "node src/cli.js plan",
+    "write": "node src/cli.js write",
+    "pins": "node src/cli.js pins",
+    "audit": "node src/cli.js audit",
+    "newsletter": "node src/cli.js newsletter",
+    "status": "node src/cli.js status"
   },
   "keywords": [],
   "author": "",
@@ -12,7 +20,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^0.78.0",
     "better-sqlite3": "^12.6.2",
-    "chalk": "^5.6.2",
+    "chalk": "^4.1.2",
     "commander": "^14.0.3",
     "dotenv": "^17.3.1"
   }
