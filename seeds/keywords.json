@@ -1,0 +1,42 @@
+{
+  "travel": [
+    {"keyword": "best restaurants palm beach 2026", "volume": 2400, "difficulty": 25},
+    {"keyword": "best restaurants miami locals guide", "volume": 3600, "difficulty": 35},
+    {"keyword": "best restaurants nyc 2026", "volume": 8100, "difficulty": 55},
+    {"keyword": "best hotels bar harbor maine", "volume": 1900, "difficulty": 20},
+    {"keyword": "boston travel guide 2026", "volume": 1300, "difficulty": 30},
+    {"keyword": "luxury hotels palm beach florida", "volume": 1600, "difficulty": 35},
+    {"keyword": "where to eat in palm beach", "volume": 1100, "difficulty": 20},
+    {"keyword": "miami restaurant guide locals", "volume": 880, "difficulty": 25},
+    {"keyword": "bar harbor maine travel guide", "volume": 1400, "difficulty": 18},
+    {"keyword": "best brunch miami 2026", "volume": 2200, "difficulty": 30},
+    {"keyword": "romantic restaurants palm beach", "volume": 720, "difficulty": 15},
+    {"keyword": "where to stay boston 2026", "volume": 1500, "difficulty": 32}
+  ],
+  "style": [
+    {"keyword": "quiet luxury brands 2026", "volume": 4400, "difficulty": 30},
+    {"keyword": "elegant dinner outfit", "volume": 2900, "difficulty": 28},
+    {"keyword": "timeless wardrobe staples", "volume": 1800, "difficulty": 25},
+    {"keyword": "capsule wardrobe women over 40", "volume": 2200, "difficulty": 22},
+    {"keyword": "investment pieces fashion", "volume": 1400, "difficulty": 20},
+    {"keyword": "quiet luxury outfit ideas", "volume": 1900, "difficulty": 18},
+    {"keyword": "classic style women 2026", "volume": 1600, "difficulty": 28},
+    {"keyword": "old money aesthetic outfits", "volume": 5400, "difficulty": 40},
+    {"keyword": "elegant summer outfits 2026", "volume": 3200, "difficulty": 32}
+  ],
+  "food": [
+    {"keyword": "easy roast chicken recipe", "volume": 6600, "difficulty": 45},
+    {"keyword": "easy meatloaf recipe", "volume": 5400, "difficulty": 50},
+    {"keyword": "elegant dinner party recipes", "volume": 1200, "difficulty": 18},
+    {"keyword": "easy weeknight dinners", "volume": 8100, "difficulty": 55},
+    {"keyword": "simple pasta recipes", "volume": 4400, "difficulty": 45},
+    {"keyword": "best homemade soup recipes", "volume": 2900, "difficulty": 38}
+  ],
+  "lifestyle": [
+    {"keyword": "butter mom aesthetic", "volume": 3600, "difficulty": 15},
+    {"keyword": "intentional living tips", "volume": 1800, "difficulty": 20},
+    {"keyword": "quiet luxury lifestyle", "volume": 2200, "difficulty": 22},
+    {"keyword": "morning routine elegant", "volume": 880, "difficulty": 12},
+    {"keyword": "minimalist home aesthetic", "volume": 2400, "difficulty": 28}
+  ]
+}
