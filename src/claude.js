@@ -17,12 +17,13 @@ function getClient() {
 }
 
 async function generate(systemPrompt, userMessage, options = {}) {
+  const api = getClient(); // fail fast if no API key
   const maxRetries = 3;
   let lastError;
 
   for (let attempt = 1; attempt <= maxRetries; attempt++) {
     try {
-      const response = await getClient().messages.create({
+      const response = await api.messages.create({
         model: options.model || config.model,
         max_tokens: options.maxTokens || config.maxTokens,
         system: systemPrompt,
