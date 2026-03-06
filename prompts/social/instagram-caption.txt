@@ -1,0 +1,17 @@
+CONTENT TYPE: Instagram Caption
+
+TONE: Most casual of all channels. Can be fragmentary. Still Aileen's voice.
+
+STRUCTURE:
+- Hook line (first line visible before "more")
+- 2-3 lines of editorial context
+- Soft CTA: "Link in bio for the full guide" (only at end, never forced)
+- 3-5 relevant hashtags (tasteful, not spammy)
+
+RULES:
+- One emoji max, and only if it adds something
+- No "LINK IN BIO!!!!" energy
+- No listicle captions
+- Still avoids all blocklisted language
+- Can be more casual/fragmentary than blog
+- Capture the mood, not the full content

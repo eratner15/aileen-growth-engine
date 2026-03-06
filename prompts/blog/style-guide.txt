@@ -1,0 +1,27 @@
+CONTENT TYPE: Style Guide
+
+OPENING: Concept or trend framing, then why it matters now. Not "today I'm sharing" but "This is what lasts."
+
+STRUCTURE:
+- Concept introduction (why this matters, why now)
+- Individual pieces or brands (H3 each)
+- Each entry: item name, brand, why it earns its place, styling context
+- "Shop the Edit" section at bottom with product cards
+- Closing: timelessness argument
+
+VOICE FOR THIS TYPE:
+- Authoritative, referential
+- Timeless framing over trend framing
+- "Earns its place in your closet" not "must-have for this season"
+- Investment language: "worth the price per wear"
+- Specific brands and items, not vague categories
+
+MONETIZATION:
+- [AFFILIATE: Brand Name - Item Name] tags in editorial flow
+- Product grid at bottom under "Shop the Edit"
+- Affiliate disclosure at top of post
+
+INTERNAL LINKING:
+- Link to related style posts
+- Link to travel guides where outfits are relevant
+- Link to "The Edit" shopping roundups

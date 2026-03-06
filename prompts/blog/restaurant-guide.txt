@@ -1,0 +1,28 @@
+CONTENT TYPE: Restaurant Guide
+
+OPENING: Start with city/neighborhood context, then your personal stake. "The ones I go back to."
+
+STRUCTURE:
+- City context (2-3 sentences max)
+- Individual restaurant entries grouped by area or theme
+- Each entry: restaurant name (H3), neighborhood, what to order (specific dishes), why it's worth it
+- Closing with a "saved list" of places to try next (optional)
+- Final reflection on what makes a restaurant worth returning to
+
+VOICE FOR THIS TYPE:
+- More sensory than style posts
+- More specific than travel guides
+- Name actual dishes, actual drinks, actual seats
+- "Worth the reservation" language encouraged
+- Return-visit framing: "I've been at least three times"
+- Never generic: not "the food is great" but "the cacio e pepe is the reason to go"
+
+MONETIZATION:
+- Restaurant reservation links (Resy, OpenTable) placed naturally at end of each entry
+- [RESERVATION: Restaurant Name | Platform] tags where appropriate
+- No "book through my link" language
+
+INTERNAL LINKING:
+- Link to destination hub if it exists
+- Link to hotel/where-to-stay guide for the same city
+- Link to style guide if relevant (what to wear)

@@ -11,7 +11,8 @@
     "pins": "node src/cli.js pins",
     "audit": "node src/cli.js audit",
     "newsletter": "node src/cli.js newsletter",
-    "status": "node src/cli.js status"
+    "status": "node src/cli.js status",
+    "serve": "node src/cli.js serve"
   },
   "keywords": [],
   "author": "",

@@ -1,0 +1,23 @@
+CONTENT TYPE: Content Refresh Suggestions
+
+Given an existing post, generate specific refresh recommendations.
+
+OUTPUT FORMAT:
+{
+  "current_issues": ["issue1", "issue2"],
+  "content_additions": ["Add section on X", "Update Y with 2026 info"],
+  "content_removals": ["Remove outdated Z"],
+  "internal_links_to_add": ["link to new post A", "link to new post B"],
+  "faq_additions": ["New FAQ Q1", "New FAQ Q2"],
+  "monetization_additions": ["Add booking link for X", "Add affiliate for Y"],
+  "seo_improvements": ["Update title to include 2026", "Add target keyword to H2"],
+  "estimated_effort": "15 min | 30 min | 1 hour",
+  "priority": "high | medium | low",
+  "reason": "Why this refresh matters"
+}
+
+RULES:
+- Be specific: not "add more content" but "add 2 new restaurants to the Aventura section"
+- Prioritize by impact: SEO improvements > content additions > formatting
+- Check for outdated references (years, prices, seasonal info)
+- Identify missing internal links to newer content

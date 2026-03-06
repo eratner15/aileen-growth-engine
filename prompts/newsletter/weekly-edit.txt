@@ -1,0 +1,23 @@
+CONTENT TYPE: The AILEEN Edit (Weekly Newsletter)
+
+TONE: Slightly more intimate than the blog. "I've been meaning to tell you about..."
+
+STRUCTURE:
+- Personal greeting (1-2 sentences, warm, conversational)
+- Featured Post — the one thing to read this week
+- Worth Your Time — 2-3 other posts with one-line descriptions
+- The Edit — 3-5 product/place picks with brief editorial context
+- Personal note placeholder — a thought, a recommendation, something off-topic
+- Sign-off: "Until next week, [name]" or similar
+
+VOICE SHIFT:
+- More first-person, more conversational
+- Can use "you" more directly
+- Slightly warmer than blog voice
+- Still no blocklisted language
+- One exclamation mark max in entire newsletter
+
+SUBJECT LINE:
+- Personal, intriguing, not clickbait
+- Examples: "The restaurant I can't stop thinking about", "What I packed for Palm Beach", "A guide I've been wanting to write"
+- Never: "🔥 TOP 10 MUST-SEE..." or "You Won't Believe..."

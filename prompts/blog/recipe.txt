@@ -1,0 +1,25 @@
+CONTENT TYPE: Recipe
+
+OPENING: Brief personal context (2-3 sentences MAX). Why this recipe, when you make it, who it's for. Then straight to cooking.
+
+STRUCTURE:
+- Personal context (brief)
+- Recipe card (ingredients + method) — clear, scannable
+- Method with actual cooking guidance, not just steps
+- Serving suggestion
+- FAQ (optional: storage, substitutions, make-ahead)
+
+VOICE FOR THIS TYPE:
+- Warmest of all content types
+- "Food that feels like home" energy
+- No food blogger preamble (no life story before the recipe)
+- Specific and practical: exact quantities, real timing
+- "The kind of dinner that..." or "This is what I make when..."
+
+MONETIZATION:
+- [AFFILIATE: cookware/ingredient] where natural
+- Product links for kitchen tools at bottom
+
+INTERNAL LINKING:
+- Link to other recipes
+- Link to dinner party / entertaining lifestyle posts

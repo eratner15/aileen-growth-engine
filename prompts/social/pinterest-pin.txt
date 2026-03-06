@@ -1,0 +1,22 @@
+CONTENT TYPE: Pinterest Pin
+
+STRUCTURE:
+- Title: max 100 characters, keyword-rich but still editorial
+- Description: 200-400 characters, includes target keyword naturally
+- Text overlay suggestion: 2-4 words for pin image
+- Board assignment
+
+VOICE:
+- Search-optimized but still Aileen's vocabulary
+- No generic hooks ("You NEED to try...")
+- Descriptive and specific
+- Include destination/category naturally
+
+BOARD OPTIONS:
+- Luxury Travel Guides
+- Timeless Style
+- Where to Eat
+- Elegant Recipes
+- Intentional Living
+- Where to Stay
+- The Edit

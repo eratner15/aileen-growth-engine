@@ -1,0 +1,16 @@
+CONTENT TYPE: Meta Description
+
+RULES:
+- 150-160 characters exactly
+- Include target keyword naturally in first half
+- End with value proposition or intrigue
+- Aileen's voice, not generic SEO
+- No "Click here" or "Learn more" CTAs
+
+GOOD EXAMPLES:
+- "The best restaurants in Miami — the ones worth the reservation, from a local who goes back. A curated guide to Miami dining."
+- "Quiet luxury brands that earn their place in your closet. Timeless pieces from The Row, Khaite, and more."
+
+BAD EXAMPLES:
+- "Discover the top 10 best restaurants in Miami! Read our comprehensive guide to dining in Miami."
+- "Looking for quiet luxury brands? This ultimate guide has everything you need!"

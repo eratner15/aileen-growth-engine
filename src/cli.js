@@ -296,6 +296,61 @@ program
     }
   });
 
+// ── deploy ────────────────────────────────────────────
+program
+  .command('deploy')
+  .description('Deploy a draft to the Astro site content directory')
+  .requiredOption('--slug <slug>', 'Slug of the draft to deploy')
+  .option('--draft', 'Deploy as draft (not visible on site)')
+  .action((opts) => {
+    console.log(chalk.bold('\n  Astro Deployer\n'));
+    try {
+      const { deploy } = require('./deploy');
+      const result = deploy(opts.slug, { draft: opts.draft });
+      console.log(chalk.green(`  Deployed to ${result.pillar}/${opts.slug}`));
+      console.log(`  Path: ${chalk.cyan(result.destPath)}`);
+      if (result.draft) console.log(chalk.yellow('  Status: draft (set draft: false to publish)'));
+      console.log(chalk.dim('\n  Next step: Run "aileen publish" to build and deploy to Cloudflare.\n'));
+    } catch (err) {
+      console.error(chalk.red(`  Error: ${err.message}\n`));
+      process.exit(1);
+    }
+  });
+
+// ── publish ──────────────────────────────────────────
+program
+  .command('publish')
+  .description('Build the Astro site and deploy to Cloudflare')
+  .action(() => {
+    console.log(chalk.bold('\n  Build & Deploy\n'));
+    try {
+      const { publish } = require('./deploy');
+      publish();
+      console.log(chalk.bold.green('\n  Site deployed to cafecito-ai.com/magazine\n'));
+    } catch (err) {
+      console.error(chalk.red(`  Error: ${err.message}\n`));
+      process.exit(1);
+    }
+  });
+
+// ── import-astro ─────────────────────────────────────
+program
+  .command('import-astro')
+  .description('Import posts from Astro content directory into the database')
+  .action(() => {
+    console.log(chalk.bold('\n  Astro Content Importer\n'));
+    try {
+      const db = require('./db');
+      const { importAstro } = require('./deploy');
+      const count = importAstro(db);
+      console.log(chalk.green(`  ${count} posts imported from Astro content directory`));
+      console.log(chalk.dim('  Posts are now available for auditing and internal linking.\n'));
+    } catch (err) {
+      console.error(chalk.red(`  Error: ${err.message}\n`));
+      process.exit(1);
+    }
+  });
+
 // ── run-week ──────────────────────────────────────────
 program
   .command('run-week')
@@ -351,6 +406,166 @@ program
       console.error(chalk.red(`\n  Error: ${err.message}\n`));
       process.exit(1);
     }
+  });
+
+// ── voice-check ──────────────────────────────────────
+program
+  .command('voice-check <file>')
+  .description('Run voice validation on a markdown file')
+  .option('--skip-llm', 'Skip LLM-based scoring (faster, rule-based only)')
+  .action(async (file, opts) => {
+    const { validateVoice } = require('./voice-validator');
+    const fs = require('fs');
+    const content = fs.readFileSync(file, 'utf8');
+    console.log('  Running voice validation...');
+    const result = await validateVoice(content, { skipLLM: opts.skipLlm });
+    console.log(`\n  Voice Score: ${result.final_score}/100`);
+    console.log(`  Verdict: ${result.final_verdict}`);
+    if (result.rule_based.issues.length > 0) {
+      console.log('\n  Issues:');
+      for (const issue of result.rule_based.issues) {
+        console.log(`    - [${issue.severity}] ${issue.type}: ${issue.word || issue.phrase || issue.pattern || ''}`);
+      }
+    }
+    if (result.llm_based) {
+      console.log(`\n  LLM Score Breakdown:`);
+      console.log(`    Tone: ${result.llm_based.tone.score}/20`);
+      console.log(`    Specificity: ${result.llm_based.specificity.score}/20`);
+      console.log(`    Rhythm: ${result.llm_based.rhythm.score}/20`);
+      console.log(`    Confidence: ${result.llm_based.editorial_confidence.score}/20`);
+      console.log(`    Anti-patterns: ${result.llm_based.anti_pattern_avoidance.score}/20`);
+      if (result.llm_based.suggested_rewrites?.length > 0) {
+        console.log('\n  Suggested Rewrites:');
+        for (const r of result.llm_based.suggested_rewrites) {
+          console.log(`    Original: "${r.original}"`);
+          console.log(`    Suggested: "${r.suggested}"`);
+          console.log(`    Reason: ${r.reason}\n`);
+        }
+      }
+    }
+  });
+
+// ── titles ───────────────────────────────────────────
+program
+  .command('titles <keyword>')
+  .description('Generate SEO title options for a keyword')
+  .action(async (keyword) => {
+    const { generateTitleOptions } = require('./ai-service');
+    console.log('  Generating title options...');
+    const result = await generateTitleOptions(keyword, keyword);
+    console.log('\n' + result);
+  });
+
+// ── meta ─────────────────────────────────────────────
+program
+  .command('meta <title>')
+  .option('-k, --keyword <keyword>', 'Target keyword')
+  .description('Generate meta description options')
+  .action(async (title, opts) => {
+    const { generateMetaDescriptions } = require('./ai-service');
+    console.log('  Generating meta descriptions...');
+    const result = await generateMetaDescriptions(title, opts.keyword || title);
+    console.log('\n' + result);
+  });
+
+// ── outline ──────────────────────────────────────────
+program
+  .command('outline <title>')
+  .option('-k, --keyword <keyword>', 'Target keyword')
+  .option('-t, --type <type>', 'Content type', 'article')
+  .description('Generate article outline')
+  .action(async (title, opts) => {
+    const { generateOutline } = require('./ai-service');
+    console.log('  Generating outline...');
+    const result = await generateOutline(title, opts.keyword || title, opts.type);
+    console.log('\n' + result);
+  });
+
+// ── faq ──────────────────────────────────────────────
+program
+  .command('faq <title>')
+  .option('-k, --keyword <keyword>', 'Target keyword')
+  .description('Generate FAQ suggestions')
+  .action(async (title, opts) => {
+    const { generateFAQ } = require('./ai-service');
+    console.log('  Generating FAQ suggestions...');
+    const result = await generateFAQ(title, opts.keyword || title);
+    console.log('\n' + result);
+  });
+
+// ── social ───────────────────────────────────────────
+program
+  .command('social <title>')
+  .option('-p, --platform <platform>', 'Platform (instagram, tiktok)', 'instagram')
+  .description('Generate social media captions')
+  .action(async (title, opts) => {
+    const { generateSocialCaptions } = require('./ai-service');
+    console.log(`  Generating ${opts.platform} captions...`);
+    const result = await generateSocialCaptions(title, '', opts.platform);
+    console.log('\n' + result);
+  });
+
+// ── rewrite ──────────────────────────────────────────
+program
+  .command('rewrite <file>')
+  .option('-t, --type <type>', 'Content type', 'article')
+  .description('Rewrite content for stronger voice alignment')
+  .action(async (file, opts) => {
+    const { rewriteForVoice } = require('./ai-service');
+    const fs = require('fs');
+    const content = fs.readFileSync(file, 'utf8');
+    console.log('  Rewriting for voice alignment...');
+    const result = await rewriteForVoice(content, opts.type);
+    const outPath = file.replace('.md', '-rewritten.md');
+    fs.writeFileSync(outPath, result);
+    console.log(`  Rewritten version saved to: ${outPath}`);
+  });
+
+// ── refresh ──────────────────────────────────────────
+program
+  .command('refresh <file>')
+  .description('Generate content refresh suggestions')
+  .action(async (file) => {
+    const { generateRefreshSuggestions } = require('./ai-service');
+    const fs = require('fs');
+    const content = fs.readFileSync(file, 'utf8');
+    const dateMatch = content.match(/date:\s*"?(\d{4}-\d{2}-\d{2})"?/);
+    const titleMatch = content.match(/title:\s*"([^"]+)"/);
+    console.log('  Generating refresh suggestions...');
+    const result = await generateRefreshSuggestions(
+      titleMatch?.[1] || 'Unknown',
+      content,
+      dateMatch?.[1] || 'Unknown'
+    );
+    console.log('\n' + result);
+  });
+
+// ── follow-up ────────────────────────────────────────
+program
+  .command('follow-up <title>')
+  .option('-p, --pillar <pillar>', 'Pillar', 'travel')
+  .option('-d, --destinations <destinations>', 'Comma-separated destinations', '')
+  .description('Suggest follow-up articles')
+  .action(async (title, opts) => {
+    const { suggestFollowUps } = require('./ai-service');
+    const db = require('./db');
+    const existingPosts = db.prepare('SELECT title, pillar, url FROM existing_posts LIMIT 30').all();
+    const destinations = opts.destinations ? opts.destinations.split(',') : [];
+    console.log('  Generating follow-up suggestions...');
+    const result = await suggestFollowUps(title, opts.pillar, destinations, existingPosts);
+    console.log('\n' + result);
+  });
+
+// ── serve ────────────────────────────────────────────
+program
+  .command('serve')
+  .description('Start the API server for interactive admin dashboards')
+  .option('-p, --port <port>', 'Port to listen on', '3001')
+  .action((opts) => {
+    if (opts.port) process.env.AILEEN_API_PORT = opts.port;
+    console.log(chalk.bold('\n  AILEEN API Server\n'));
+    const { startServer } = require('./server');
+    startServer();
   });
 
 program.parse();

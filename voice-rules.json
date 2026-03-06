@@ -1,0 +1,183 @@
+{
+  "version": "1.0",
+  "blocklist": {
+    "words": [
+      "vibes", "aesthetic", "hack", "obsessed", "game-changer", "slay",
+      "nestled", "boasts", "plethora", "delve", "stunning", "amazing",
+      "incredible", "ultimate", "gorgeous", "breathtaking", "jaw-dropping",
+      "hidden gem", "bucket list", "wanderlust", "foodie", "yummy",
+      "scrumptious", "mouthwatering", "iconic", "epic", "insane",
+      "literally", "magical", "dreamy", "unreal", "perfection"
+    ],
+    "phrases": [
+      "let's dive in",
+      "in today's fast-paced world",
+      "whether you're a ... or a ...",
+      "look no further",
+      "without further ado",
+      "it's important to note",
+      "a must-have",
+      "comprehensive guide",
+      "everything you need to know",
+      "I'm so excited to share",
+      "you won't want to miss",
+      "trust me on this one",
+      "if you know, you know",
+      "that said",
+      "at the end of the day",
+      "here's the thing",
+      "I can't even",
+      "literally obsessed",
+      "low key",
+      "it hits different",
+      "chef's kiss",
+      "main character energy",
+      "giving very much",
+      "link in bio",
+      "use my code",
+      "shop my link",
+      "swipe up",
+      "in this post I'll share"
+    ],
+    "patterns": [
+      "^Let's (?:dive|jump|get) (?:in|into|started)",
+      "(?:I'm|I am) (?:so |really )?(?:obsessed|excited|thrilled)",
+      "you (?:guys|all) (?:know|asked)",
+      "(?:best|top|ultimate) \\d+ (?:things|places|restaurants|hotels)",
+      "^(?:So|OK so|Okay so),? ",
+      "(?:game|life)[- ]changer",
+      "you need to (?:try|see|visit|eat|go)",
+      "(?:literally|actually) (?:the best|dying|can't)"
+    ]
+  },
+  "preferred": {
+    "constructions": [
+      "the kind of [noun] that [quality]",
+      "worth [gerund]: worth the reservation, worth knowing, worth returning to",
+      "the ones I go back to",
+      "what's actually worth it",
+      "no fluff, no filler",
+      "earns its place",
+      "the ones worth knowing"
+    ],
+    "vocabulary": [
+      "elegant", "timeless", "refined", "intentional", "curated",
+      "thoughtful", "polished", "considered", "understated", "assured",
+      "effortless", "restrained", "editorial", "honest", "genuine"
+    ],
+    "openings": {
+      "restaurant_guide": "City context statement, then personal stake — 'the ones I go back to'",
+      "style_post": "Concept framing, then why it matters now — 'this is what lasts'",
+      "travel_guide": "Destination mood-setting, then practical promise — 'here's exactly what to do'",
+      "hotel_review": "Experiential hook, then specific detail — 'the kind of hotel that...'",
+      "recipe": "Brief personal context (2-3 sentences max), then straight to cooking",
+      "newsletter": "Intimate, first-person, conversational greeting",
+      "the_edit": "Seasonal or thematic framing, then curated selections"
+    }
+  },
+  "structure": {
+    "sentence_rhythm": "Mix short declarative (5-10 words) with longer flowing (15-25 words). Short lands the point. Long paints the picture.",
+    "paragraph_length": "2-4 sentences. Never walls of text.",
+    "h2_style": "Descriptive, not clickbait. 'Where to Stay' not '10 AMAZING Hotels You NEED to Book'",
+    "closing_style": "Opinion stated as fact, no hedging. Quiet confidence.",
+    "perspective": {
+      "personal_takes": "first person singular: I go back to, I recommend",
+      "editorial_authority": "first person plural: we focus on what lasts"
+    }
+  },
+  "scoring": {
+    "weights": {
+      "blocklist_violation": -15,
+      "pattern_violation": -10,
+      "preferred_construction_used": 5,
+      "preferred_vocabulary_used": 2,
+      "sentence_rhythm_balanced": 10,
+      "paragraph_length_appropriate": 5,
+      "opening_matches_type": 10,
+      "closing_has_confidence": 5,
+      "affiliate_natural_placement": 5,
+      "no_hedging_language": 5
+    },
+    "thresholds": {
+      "publish_ready": 75,
+      "needs_editing": 50,
+      "rewrite_required": 0
+    }
+  },
+  "content_types": {
+    "restaurant_guide": {
+      "voice_shift": "Specific, sensory, return-oriented. Name dishes. 'The cacio e pepe is the reason to go.'",
+      "required_elements": ["specific_dishes", "neighborhood_context", "return_visit_framing", "reservation_worthiness"],
+      "monetization": ["reservation_links"]
+    },
+    "hotel_review": {
+      "voice_shift": "Experiential detail. Specific rooms, touches, feelings. 'The kind of hotel that...'",
+      "required_elements": ["specific_rooms", "arrival_experience", "rebookability", "who_its_for"],
+      "monetization": ["booking_links"]
+    },
+    "style_guide": {
+      "voice_shift": "Authoritative, referential, timeless framing. 'This is what lasts.'",
+      "required_elements": ["timelessness_argument", "specific_pieces", "styling_context", "investment_framing"],
+      "monetization": ["affiliate_products"]
+    },
+    "travel_guide": {
+      "voice_shift": "Practical warmth. Real logistics. 'Here's exactly what to do.'",
+      "required_elements": ["when_to_go", "where_to_stay", "where_to_eat", "what_to_do"],
+      "monetization": ["booking_links", "reservation_links", "affiliate_products"]
+    },
+    "recipe": {
+      "voice_shift": "Brief personal context, then clean instruction. No life story preamble.",
+      "required_elements": ["personal_context_brief", "ingredients", "method", "serving_suggestion"],
+      "monetization": ["affiliate_products"]
+    },
+    "the_edit": {
+      "voice_shift": "Curated commerce. Each pick has editorial context. 'Earns its place.'",
+      "required_elements": ["thematic_framing", "individual_picks_with_context", "why_each_earns_its_place"],
+      "monetization": ["affiliate_products"]
+    },
+    "destination_hub": {
+      "voice_shift": "Overview authority. Connect restaurants + hotels + style + travel for one place.",
+      "required_elements": ["destination_overview", "best_time_to_visit", "content_links_by_type"],
+      "monetization": ["booking_links", "reservation_links", "affiliate_products"]
+    }
+  },
+  "channel_variants": {
+    "blog": {
+      "formality": 3.5,
+      "max_exclamation_marks": 0,
+      "emoji_allowed": false
+    },
+    "newsletter": {
+      "formality": 3.0,
+      "max_exclamation_marks": 1,
+      "emoji_allowed": false,
+      "tone_shift": "slightly more intimate and conversational"
+    },
+    "pinterest": {
+      "formality": 3.0,
+      "max_exclamation_marks": 0,
+      "emoji_allowed": false,
+      "tone_shift": "shorter, search-optimized, still Aileen's vocabulary"
+    },
+    "instagram": {
+      "formality": 2.5,
+      "max_exclamation_marks": 1,
+      "emoji_allowed": true,
+      "tone_shift": "most casual, can be fragmentary"
+    },
+    "tiktok": {
+      "formality": 2.0,
+      "max_exclamation_marks": 1,
+      "emoji_allowed": true,
+      "tone_shift": "conversational, hook-driven, still avoids blocklist"
+    }
+  },
+  "editorial_positioning": {
+    "curated_not_exhaustive": "5 great picks, not 50 mediocre ones",
+    "selective_not_maximalist": "Every item earns its place",
+    "confident_not_loud": "State opinions as facts, no hedging",
+    "practical_luxury_not_flashy": "Quality and taste over price tags and logos",
+    "return_oriented_not_novelty": "The ones I go back to, not the ones that just opened",
+    "tasteful_utility_not_content_farm": "Useful + elevated, never SEO-stuffed filler"
+  }
+}

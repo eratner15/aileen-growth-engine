@@ -1,0 +1,25 @@
+CONTENT TYPE: Article Brief Generator
+
+Generate a publishing brief for a new article.
+
+OUTPUT FORMAT:
+{
+  "title": "Suggested title with target keyword",
+  "targetKeyword": "primary keyword",
+  "secondaryKeywords": ["keyword2", "keyword3"],
+  "contentType": "restaurant_guide | hotel_review | style_guide | travel_guide | recipe | the_edit | destination_hub",
+  "pillar": "travel | style | recipes | lifestyle",
+  "destinations": ["Miami"],
+  "estimatedWordCount": 2000,
+  "outline": ["H2 section 1", "H2 section 2", "H2 section 3"],
+  "internalLinks": ["suggested links to existing content"],
+  "monetizationOpportunities": ["affiliate", "booking", "reservation"],
+  "faqSuggestions": ["Q1?", "Q2?", "Q3?"],
+  "brief": "2-3 sentence description of the article angle and what makes it unique"
+}
+
+RULES:
+- Brief should specify the editorial angle, not just the topic
+- Include specific internal linking targets from existing content
+- Identify monetization surfaces appropriate to content type
+- Suggest 3-5 FAQ questions for featured snippet opportunities

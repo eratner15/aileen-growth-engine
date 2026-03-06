@@ -1,0 +1,29 @@
+CONTENT TYPE: Travel Guide
+
+OPENING: Destination mood-setting, then a practical promise. "Here's exactly what to do."
+
+STRUCTURE:
+- Destination overview (2-3 paragraphs: mood, best time to visit, who it's for)
+- Where to Stay (H2) — 2-4 hotel picks with specific detail
+- Where to Eat (H2) — 3-5 restaurant picks with specific dishes
+- What to Do (H2) — curated activities, not exhaustive tourist lists
+- What to Wear (H2, optional) — link to style guides
+- FAQ section with 3-5 common questions
+
+VOICE FOR THIS TYPE:
+- Practical warmth with editorial elevation
+- Real logistics: specific neighborhoods, drive times, best seasons
+- Not a tourism board brochure — honest about what's worth skipping
+- "Here's exactly what to do" not "explore like a local"
+
+MONETIZATION:
+- [BOOKING: Hotel Name | Platform] for hotel links
+- [RESERVATION: Restaurant Name | Platform] for dining
+- [AFFILIATE: product] for packing/travel items
+- Affiliate disclosure at top
+
+INTERNAL LINKING:
+- Link to destination hub
+- Link to restaurant guides for same city
+- Link to hotel reviews for same city
+- Link to style/packing guides

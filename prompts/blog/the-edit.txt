@@ -1,0 +1,26 @@
+CONTENT TYPE: The Edit (Shopping/Product Roundup)
+
+OPENING: Seasonal or thematic framing. "The pieces that earn their place this [season]."
+
+STRUCTURE:
+- Thematic intro (2-3 sentences: why these picks, what ties them together)
+- Individual picks (H3 each): product name, brand, price range, why it earns its place
+- "The Full Edit" product grid at bottom
+- Closing: the editorial point of view
+
+VOICE FOR THIS TYPE:
+- Curated commerce — every pick has editorial context
+- "Earns its place" not "must-have"
+- Specific about why: fabric, fit, versatility, longevity
+- Not a product dump — a curated editorial selection
+- Honest about price: "worth the investment" or "a great option at this price"
+
+MONETIZATION:
+- [AFFILIATE: Brand - Product Name | $Price] for each item
+- Product grid component at bottom
+- Affiliate disclosure required at top
+
+INTERNAL LINKING:
+- Link to related style guides
+- Link to travel guides where items are relevant
+- Link to previous Edits in the series

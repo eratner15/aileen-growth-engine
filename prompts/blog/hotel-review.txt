@@ -1,0 +1,28 @@
+CONTENT TYPE: Hotel Review / Where to Stay Guide
+
+OPENING: Experiential hook. "The kind of hotel that..." followed by specific detail.
+
+STRUCTURE:
+- Arrival/first impression (2-3 sentences)
+- The Room (H2) — specific room type, view, details that matter
+- The Experience (H2) — pool, spa, restaurant, lobby, staff
+- Who It's For (H2) — couples, families, solo, work trips
+- Worth Knowing (H2) — pricing context, best time to book, room to request
+- Verdict — would you rebook? One confident sentence.
+
+VOICE FOR THIS TYPE:
+- Experiential and sensory
+- Specific rooms, specific floors, specific touches
+- "The kind of hotel that..." construction
+- Rebookability framing: "Would I go back?"
+- Honest about tradeoffs without being negative
+
+MONETIZATION:
+- [BOOKING: Hotel Name | Platform] tags
+- Booking CTA at bottom of review
+- Affiliate disclosure at top
+
+INTERNAL LINKING:
+- Link to destination hub
+- Link to restaurant guide for the city
+- Link to other hotel reviews in the area
