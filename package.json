@@ -1,23 +1,24 @@
 {
-  "name": "aileen-growth-engine",
-  "version": "1.0.0",
+  "name": "evan-growth-engine",
+  "version": "2.0.0",
+  "description": "EVAN OS Growth Engine — Marketing-first autonomous flywheel",
   "main": "src/cli.js",
   "bin": {
-    "aileen": "./src/cli.js"
+    "evan": "./src/cli.js"
   },
   "scripts": {
+    "classify": "node src/cli.js classify",
+    "enrich": "node src/cli.js enrich",
     "plan": "node src/cli.js plan",
-    "write": "node src/cli.js write",
+    "social": "node src/cli.js social",
     "pins": "node src/cli.js pins",
-    "audit": "node src/cli.js audit",
     "newsletter": "node src/cli.js newsletter",
     "status": "node src/cli.js status",
     "serve": "node src/cli.js serve"
   },
   "keywords": [],
-  "author": "",
+  "author": "Evan Ratner",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "@anthropic-ai/sdk": "^0.78.0",
     "better-sqlite3": "^12.6.2",

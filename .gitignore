@@ -4,3 +4,8 @@ db/*.db
 db/*.db-shm
 db/*.db-wal
 output/
+.wrangler/
+.dev.vars
+*.log
+*:Zone.Identifier
+dist/

@@ -19,13 +19,11 @@ function createServer() {
     const parsed = url.parse(req.url, true);
     const path = parsed.pathname;
 
-    // JSON response helper
     const json = (data, status = 200) => {
       res.writeHead(status, { 'Content-Type': 'application/json' });
       res.end(JSON.stringify(data));
     };
 
-    // Read POST body
     const readBody = () => new Promise((resolve) => {
       let body = '';
       req.on('data', chunk => body += chunk);
@@ -38,37 +36,94 @@ function createServer() {
     try {
       // ── Health check ──
       if (path === '/api/health') {
-        return json({ status: 'ok', engine: 'aileen-growth-engine', version: '1.0.0' });
+        return json({ status: 'ok', engine: 'evan-os', version: '2.0.0' });
       }
 
       // ── Status ──
       if (path === '/api/status') {
-        const db = require('./db');
-        const planned = db.prepare("SELECT COUNT(*) as c FROM content_calendar WHERE status = 'planned'").get().c;
-        const drafted = db.prepare("SELECT COUNT(*) as c FROM content_calendar WHERE status = 'drafted'").get().c;
-        const published = db.prepare("SELECT COUNT(*) as c FROM content_calendar WHERE status = 'published'").get().c;
-        const existingCount = db.prepare("SELECT COUNT(*) as c FROM existing_posts").get().c;
-        const totalPins = db.prepare("SELECT COUNT(*) as c FROM pins").get().c;
-        const latestSnapshot = db.prepare("SELECT total_sessions FROM snapshots ORDER BY week_of DESC LIMIT 1").get();
-        return json({
-          pipeline: { planned, drafted, published, existing: existingCount },
-          pins: { total: totalPins },
-          sessions: latestSnapshot?.total_sessions || 0,
-        });
+        try {
+          const { getSystemStatus } = require('./agents/orchestrator');
+          const status = getSystemStatus();
+          return json({ success: true, ...status });
+        } catch (e) {
+          const db = require('./db');
+          const planned = db.prepare("SELECT COUNT(*) as c FROM content_calendar WHERE status = 'planned'").get().c;
+          const drafted = db.prepare("SELECT COUNT(*) as c FROM content_calendar WHERE status = 'drafted'").get().c;
+          const published = db.prepare("SELECT COUNT(*) as c FROM content_calendar WHERE status = 'published'").get().c;
+          const existingCount = db.prepare("SELECT COUNT(*) as c FROM existing_posts").get().c;
+          const totalPins = db.prepare("SELECT COUNT(*) as c FROM pins").get().c;
+          return json({
+            pipeline: { planned, drafted, published, existing: existingCount },
+            pins: { total: totalPins },
+          });
+        }
       }
 
-      // ── Plan ──
-      if (path === '/api/plan' && req.method === 'POST') {
-        const { plan } = require('./agents/planner');
-        const result = await plan();
+      // ── Classify ──
+      if (path === '/api/classify' && req.method === 'POST') {
+        const { classify } = require('./agents/archive');
+        const result = await classify();
         return json({ success: true, ...result });
       }
 
-      // ── Write ──
-      if (path === '/api/write' && req.method === 'POST') {
+      // ── Enrich ──
+      if (path === '/api/enrich' && req.method === 'POST') {
+        const { enrich } = require('./agents/seo-agent');
+        const result = await enrich();
+        return json({ success: true, ...result });
+      }
+
+      // ── Refresh Brief ──
+      if (path === '/api/refresh-brief' && req.method === 'POST') {
         const body = await readBody();
-        const { write } = require('./agents/writer');
-        const result = await write(body.id ? parseInt(body.id) : null);
+        if (!body.slug) return json({ error: 'slug parameter required' }, 400);
+        const { refreshBrief } = require('./agents/archive');
+        const result = await refreshBrief(body.slug);
+        return json({ success: true, ...result });
+      }
+
+      // ── SEO Fix ──
+      if (path === '/api/seo-fix' && req.method === 'POST') {
+        const body = await readBody();
+        if (!body.slug) return json({ error: 'slug parameter required' }, 400);
+        const { seoFix } = require('./agents/seo-agent');
+        const result = await seoFix(body.slug);
+        return json({ success: true, ...result });
+      }
+
+      // ── Derivative ──
+      if (path === '/api/derivative' && req.method === 'POST') {
+        const body = await readBody();
+        if (!body.slug) return json({ error: 'slug parameter required' }, 400);
+        const { generateDerivative } = require('./agents/content-multiplication');
+        const result = await generateDerivative(body.slug);
+        return json({ success: true, ...result });
+      }
+
+      // ── Affiliate Suggest ──
+      if (path === '/api/affiliate-suggest' && req.method === 'POST') {
+        const body = await readBody();
+        if (!body.slug) return json({ error: 'slug parameter required' }, 400);
+        const { affiliateSuggest } = require('./agents/monetization-agent');
+        const result = await affiliateSuggest(body.slug);
+        return json({ success: true, ...result });
+      }
+
+      // ── Stack Page ──
+      if (path === '/api/stack-page' && req.method === 'POST') {
+        const body = await readBody();
+        if (!body.topic) return json({ error: 'topic parameter required' }, 400);
+        const { stackPage } = require('./agents/monetization-agent');
+        const result = await stackPage(body.topic);
+        return json({ success: true, ...result });
+      }
+
+      // ── Social ──
+      if (path === '/api/social' && req.method === 'POST') {
+        const body = await readBody();
+        if (!body.slug) return json({ error: 'slug parameter required' }, 400);
+        const { generateSocialCopy } = require('./agents/distribution-agent');
+        const result = await generateSocialCopy(body.slug);
         return json({ success: true, ...result });
       }
 
@@ -85,18 +140,17 @@ function createServer() {
         }
       }
 
-      // ── Audit ──
-      if (path === '/api/audit' && req.method === 'POST') {
-        const body = await readBody();
-        const { audit } = require('./agents/auditor');
-        const results = await audit(body.id ? parseInt(body.id) : null);
-        return json({ success: true, results });
-      }
-
       // ── Newsletter ──
       if (path === '/api/newsletter' && req.method === 'POST') {
-        const { newsletter } = require('./agents/newsletter');
-        const result = await newsletter();
+        const { generateNewsletterCopy } = require('./agents/distribution-agent');
+        const result = await generateNewsletterCopy();
+        return json({ success: true, ...result });
+      }
+
+      // ── Plan ──
+      if (path === '/api/plan' && req.method === 'POST') {
+        const { generatePlan } = require('./agents/performance-agent');
+        const result = await generatePlan();
         return json({ success: true, ...result });
       }
 
@@ -106,9 +160,8 @@ function createServer() {
         if (!body.file) return json({ error: 'file parameter required' }, 400);
         const fs = require('fs');
         if (!fs.existsSync(body.file)) return json({ error: `File not found: ${body.file}` }, 404);
-        const content = fs.readFileSync(body.file, 'utf8');
-        const { validateVoice } = require('./voice-validator');
-        const result = await validateVoice(content, { skipLLM: body.skipLLM });
+        const { voiceCheck } = require('./agents/voice-guardian');
+        const result = await voiceCheck(body.file, { skipLLM: body.skipLLM });
         return json({ success: true, ...result });
       }
 
@@ -154,6 +207,35 @@ function createServer() {
         return json({ items });
       }
 
+      // ── Suggestions (read) ──
+      if (path === '/api/suggestions') {
+        const db = require('./db');
+        const suggestions = db.prepare(
+          "SELECT * FROM suggestions WHERE status = 'pending' ORDER BY created_at DESC LIMIT 50"
+        ).all();
+        return json({ suggestions });
+      }
+
+      // ── Approve suggestion ──
+      if (path === '/api/approve' && req.method === 'POST') {
+        const body = await readBody();
+        if (!body.id) return json({ error: 'id parameter required' }, 400);
+        const db = require('./db');
+        db.prepare("UPDATE suggestions SET status = 'approved', reviewed_at = datetime('now') WHERE id = ?").run(body.id);
+        db.prepare("INSERT INTO approvals (suggestion_id, action, notes) VALUES (?, 'approved', ?)").run(body.id, body.notes || '');
+        return json({ success: true });
+      }
+
+      // ── Reject suggestion ──
+      if (path === '/api/reject' && req.method === 'POST') {
+        const body = await readBody();
+        if (!body.id) return json({ error: 'id parameter required' }, 400);
+        const db = require('./db');
+        db.prepare("UPDATE suggestions SET status = 'rejected', reviewed_at = datetime('now') WHERE id = ?").run(body.id);
+        db.prepare("INSERT INTO approvals (suggestion_id, action, notes) VALUES (?, 'rejected', ?)").run(body.id, body.notes || '');
+        return json({ success: true });
+      }
+
       // ── 404 ──
       json({ error: 'Not found' }, 404);
 
@@ -169,22 +251,31 @@ function createServer() {
 function startServer() {
   const server = createServer();
   server.listen(PORT, () => {
-    console.log(`  AILEEN API server running at http://localhost:${PORT}`);
+    console.log(`  EVAN OS API server running at http://localhost:${PORT}`);
     console.log(`  Admin dashboard can now use interactive features.`);
     console.log(`\n  Endpoints:`);
-    console.log(`    GET  /api/health      — Health check`);
-    console.log(`    GET  /api/status      — Pipeline status`);
-    console.log(`    GET  /api/keywords    — Top unused keywords`);
-    console.log(`    GET  /api/pipeline    — Content calendar`);
-    console.log(`    POST /api/plan        — Generate content plan`);
-    console.log(`    POST /api/write       — Write next post`);
-    console.log(`    POST /api/pins        — Generate Pinterest pins`);
-    console.log(`    POST /api/audit       — Run SEO audit`);
-    console.log(`    POST /api/newsletter  — Draft newsletter`);
-    console.log(`    POST /api/voice-check — Check voice alignment`);
-    console.log(`    POST /api/deploy      — Deploy draft to Astro`);
-    console.log(`    POST /api/publish     — Build + deploy to Cloudflare`);
-    console.log(`    POST /api/import-astro — Import Astro posts to DB`);
+    console.log(`    GET  /api/health           — Health check`);
+    console.log(`    GET  /api/status           — System status`);
+    console.log(`    GET  /api/keywords         — Top unused keywords`);
+    console.log(`    GET  /api/pipeline         — Content calendar`);
+    console.log(`    GET  /api/suggestions      — Pending suggestions`);
+    console.log(`    POST /api/classify         — Bulk classify all posts`);
+    console.log(`    POST /api/enrich           — Bulk enrich frontmatter`);
+    console.log(`    POST /api/refresh-brief    — Generate refresh brief`);
+    console.log(`    POST /api/seo-fix          — Generate SEO improvements`);
+    console.log(`    POST /api/derivative       — Generate derivative brief`);
+    console.log(`    POST /api/affiliate-suggest — Suggest affiliates`);
+    console.log(`    POST /api/stack-page       — Generate stack page`);
+    console.log(`    POST /api/social           — Generate social copy`);
+    console.log(`    POST /api/pins             — Generate Pinterest pins`);
+    console.log(`    POST /api/newsletter       — Draft newsletter`);
+    console.log(`    POST /api/plan             — Generate content plan`);
+    console.log(`    POST /api/voice-check      — Check voice alignment`);
+    console.log(`    POST /api/deploy           — Deploy draft to Astro`);
+    console.log(`    POST /api/publish          — Build + deploy to CF`);
+    console.log(`    POST /api/import-astro     — Import Astro posts`);
+    console.log(`    POST /api/approve          — Approve suggestion`);
+    console.log(`    POST /api/reject           — Reject suggestion`);
     console.log(`\n  Press Ctrl+C to stop.\n`);
   });
   return server;
