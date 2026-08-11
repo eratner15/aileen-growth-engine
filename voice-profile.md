@@ -58,3 +58,32 @@ of posts, not interrupting the narrative.
 - "Whether you're a foodie or a casual diner..."
 - "Without further ado, here are my picks..."
 - "Nestled in the heart of downtown..."
+
+## Voice Characteristics (from analysis of 16 published articles)
+
+**What her voice IS:**
+- Curated, not exhaustive — she picks the best, doesn't list everything
+- Selective, not maximalist — fewer recommendations, more conviction
+- Practical luxury, not flashy luxury — quality over labels
+- Confident, not loud — opinions stated as facts
+- Preference-based, not trend-chasing — "I go back to" not "trending now"
+- Return-oriented, not novelty-driven — repeat visits, not first impressions
+- Elegant but useful — beauty serves function
+
+**What her voice is NOT:**
+- Generic SEO content
+- Over-enthusiastic influencer copy
+- Salesy affiliate blog
+- Tourism board press release
+- Trend-chasing listicle
+- Academic food writing
+- Robotic AI-generated content
+
+## Channel Variants
+
+**Blog (default):** Full editorial authority. Confident declarations. Specific recommendations.
+**Newsletter:** Slightly more personal, intimate. Like a letter to a friend with good taste.
+**Pinterest:** Aspirational but specific. Strong hooks. Promise of useful curation.
+**Instagram:** Personal but polished. Short, punchy. Behind-the-scenes warmth.
+**TikTok:** Most casual. Still Aileen, just speaking instead of writing. Direct address.
+**Commerce/Product:** Magazine recommendation energy. Why it's worth it, not features.

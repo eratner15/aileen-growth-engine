@@ -1,0 +1,25 @@
+Generate newsletter subject lines for The AILEEN Edit.
+
+RULES:
+- Personal, intriguing, not clickbait
+- Under 50 characters ideal
+- Sound like a text from a stylish friend
+- Create curiosity without being vague
+- A/B variants: one direct, one personal, one curiosity-driven
+
+GOOD EXAMPLES:
+- "The hotel room I can't stop thinking about"
+- "Miami, but make it quiet"
+- "What I'm wearing all winter"
+- "The restaurant worth the drive"
+- "Three things worth your weekend"
+
+BAD PATTERNS:
+- "You won't believe..."
+- "The ultimate guide to..."
+- "Don't miss..."
+- ALL CAPS
+- Excessive emojis
+- Generic "This week's picks"
+
+Generate 3 subject line options with preview text for each.

@@ -1,0 +1,33 @@
+Rewrite and finalize this blog post for aileenlavin.com.
+
+DRAFT:
+{content}
+
+TARGET KEYWORD: {keyword}
+
+REWRITE RULES:
+- Keep the core content but rewrite in AILEEN Magazine editorial voice
+- Short declarative sentences, first person, confident, never fussy
+- Cut filler. Tighten every paragraph. If over 1,200 words, cut 30%
+- Never use: actually, basically, honestly, obsessed, literally, insane, amazing, you guys, vibes, slay, game-changer, hack
+- Use: consider, elevated, effortless, curated, worth, investing in, the case for, my go-to
+
+6-POINT MONETIZATION CHECKLIST (run before finishing):
+
+1. BOOKS: Every book mentioned gets an Amazon affiliate link inline. Hyperlink the title. Never add a separate book section.
+
+2. PRODUCTS: Every product, tool, ingredient, brand, or item gets an affiliate link.
+   - ShopMy for fashion, beauty, home: [ShopMy: product name]
+   - Amazon for kitchen, books, pantry, travel: [Amazon: product name]
+
+3. FASHION/BEAUTY: If 3+ fashion/beauty items exist, add a minimal "Shop This" line at the bottom.
+
+4. INTERNAL LINKS: 2-3 links to other aileenlavin.com posts with descriptive anchor text.
+
+5. NO NATURAL AFFILIATE: If no products to link, suggest a 3-5 sentence editorial addition that naturally introduces one.
+
+6. HERO CALLOUT: If one standout item, add: **The one I reach for: [product name + link]**
+
+SEO: Verify keyword in title, first paragraph, at least two H2s. Write meta description (155 chars).
+
+OUTPUT: Final post in markdown with all links included.

@@ -1,0 +1,92 @@
+{
+  "phase1_money_posts": [
+    {
+      "title": "The Spring Capsule Wardrobe: 15 Pieces I Am Living In Right Now",
+      "target_keyword": "spring capsule wardrobe 2026",
+      "content_type": "the-edit",
+      "pillar": "style",
+      "word_count": 1800,
+      "notes": "ShopMy links. 15 items: Tops (4), Bottoms (3), Dresses (2), Layers (3), Shoes (3). Hero affiliate item. Phase 1 money post."
+    },
+    {
+      "title": "My Kitchen Essentials: Every Tool, Pan, and Pantry Staple I Actually Use",
+      "target_keyword": "kitchen essentials list",
+      "content_type": "the-edit",
+      "pillar": "recipes",
+      "word_count": 2200,
+      "notes": "Amazon links. 12-15 items: Cookware, Tools, Pantry, Tableware, Small Appliances. Phase 1 money post."
+    },
+    {
+      "title": "The Beauty Shelf: My Complete Skincare and Makeup Routine",
+      "target_keyword": "skincare routine for women",
+      "content_type": "the-edit",
+      "pillar": "lifestyle",
+      "word_count": 1600,
+      "notes": "ShopMy links. Morning Routine (4), Evening Routine (4), Weekly (2), Makeup Essentials (4). Phase 1 money post."
+    },
+    {
+      "title": "Everything You Need for a Dinner Party: The Complete Guide",
+      "target_keyword": "dinner party essentials",
+      "content_type": "guide",
+      "pillar": "lifestyle",
+      "word_count": 2200,
+      "notes": "Mixed ShopMy + Amazon. The Table, The Bar, The Kitchen, The Menu, The Atmosphere. 15+ affiliate links. Phase 1 money post."
+    },
+    {
+      "title": "The Travel Edit: What I Pack for Every Trip",
+      "target_keyword": "travel packing essentials",
+      "content_type": "the-edit",
+      "pillar": "travel",
+      "word_count": 1800,
+      "notes": "ShopMy + Amazon. The Bag (3), Clothing (10-piece capsule), Toiletries (4), In-Flight (5), Tech (3). Phase 1 money post."
+    }
+  ],
+  "week2_posts": [
+    { "title": "Spring Outfit Ideas for Women", "target_keyword": "spring outfit ideas 2026", "pillar": "style", "word_count": 1500 },
+    { "title": "Monday Reset: My Morning Routine", "target_keyword": "morning routine for productivity", "pillar": "lifestyle", "word_count": 1200 },
+    { "title": "Easy Weeknight Pasta Recipe", "target_keyword": "easy weeknight pasta", "pillar": "recipes", "word_count": 1200 },
+    { "title": "The Best White T-Shirts", "target_keyword": "best white t-shirt for women", "pillar": "style", "word_count": 1500 },
+    { "title": "Best Restaurants in Miami Beach", "target_keyword": "best restaurants miami beach", "pillar": "travel", "word_count": 2000 },
+    { "title": "How to Style Linen in Spring", "target_keyword": "how to style linen", "pillar": "style", "word_count": 1500 },
+    { "title": "Sourdough Discard Recipes", "target_keyword": "sourdough discard recipes", "pillar": "recipes", "word_count": 1800 },
+    { "title": "Weekend in the Hudson Valley", "target_keyword": "hudson valley weekend getaway", "pillar": "travel", "word_count": 2000 },
+    { "title": "Easy Brunch Recipes", "target_keyword": "easy brunch recipes", "pillar": "recipes", "word_count": 1500 },
+    { "title": "The Bar Cart Edit: Essentials", "target_keyword": "home bar essentials", "pillar": "lifestyle", "word_count": 1500 },
+    { "title": "Spring Home Refresh: 10 Pieces", "target_keyword": "spring home decor ideas", "pillar": "lifestyle", "word_count": 1500 },
+    { "title": "Quiet Luxury on a Budget", "target_keyword": "quiet luxury affordable", "pillar": "style", "word_count": 1800 },
+    { "title": "Best Books for March 2026", "target_keyword": "best books march 2026", "pillar": "lifestyle", "word_count": 1200 },
+    { "title": "Dream Destinations for Summer", "target_keyword": "best summer travel destinations", "pillar": "travel", "word_count": 2000 }
+  ],
+  "week3_posts": [
+    { "title": "Capsule Wardrobe Guide (Evergreen)", "target_keyword": "capsule wardrobe guide", "pillar": "style", "word_count": 2500 },
+    { "title": "Best Candles for Your Home", "target_keyword": "best candles for home", "pillar": "lifestyle", "word_count": 1200 },
+    { "title": "Sourdough Focaccia Recipe", "target_keyword": "sourdough focaccia recipe", "pillar": "recipes", "word_count": 1500 },
+    { "title": "My Everyday Jewelry Edit", "target_keyword": "everyday jewelry capsule", "pillar": "style", "word_count": 1200 },
+    { "title": "Best Boutique Hotels in NYC", "target_keyword": "best boutique hotels nyc", "pillar": "travel", "word_count": 2000 },
+    { "title": "Tablescaping for Spring", "target_keyword": "spring tablescape ideas", "pillar": "lifestyle", "word_count": 1500 },
+    { "title": "The Investment Bag: What to Buy", "target_keyword": "best investment handbags", "pillar": "style", "word_count": 1800 },
+    { "title": "One-Pot Chicken Dinner Recipe", "target_keyword": "one pot chicken dinner", "pillar": "recipes", "word_count": 1200 },
+    { "title": "Maine Travel Guide", "target_keyword": "maine travel guide", "pillar": "travel", "word_count": 2500 },
+    { "title": "The Art of the Slow Morning", "target_keyword": "slow living lifestyle", "pillar": "lifestyle", "word_count": 1500 },
+    { "title": "Spring Salad Recipes", "target_keyword": "spring salad recipes", "pillar": "recipes", "word_count": 1500 },
+    { "title": "The Linen Edit: Best Bedding", "target_keyword": "best linen bedding", "pillar": "lifestyle", "word_count": 1500 },
+    { "title": "What to Wear to a Wedding", "target_keyword": "wedding guest outfit ideas", "pillar": "style", "word_count": 1800 },
+    { "title": "Nantucket Weekend Guide", "target_keyword": "nantucket travel guide", "pillar": "travel", "word_count": 2000 }
+  ],
+  "week4_posts": [
+    { "title": "Best Coffee Shops in NYC", "target_keyword": "best coffee shops nyc", "pillar": "travel", "word_count": 1800 },
+    { "title": "My Cleaning Routine", "target_keyword": "home cleaning routine", "pillar": "lifestyle", "word_count": 1200 },
+    { "title": "Sourdough Pancakes Recipe", "target_keyword": "sourdough pancakes recipe", "pillar": "recipes", "word_count": 1200 },
+    { "title": "Best Sunscreens for Face", "target_keyword": "best face sunscreen", "pillar": "lifestyle", "word_count": 1500 },
+    { "title": "Best Family Beaches in Miami", "target_keyword": "best beaches miami families", "pillar": "travel", "word_count": 1800 },
+    { "title": "The Closet Edit: Spring", "target_keyword": "spring closet organization", "pillar": "style", "word_count": 1500 },
+    { "title": "The Date Night Edit: Style", "target_keyword": "date night outfit ideas", "pillar": "style", "word_count": 1500 },
+    { "title": "Aperol Spritz + Cocktail Hour", "target_keyword": "aperol spritz recipe", "pillar": "recipes", "word_count": 1200 },
+    { "title": "Charleston Travel Guide", "target_keyword": "charleston travel guide", "pillar": "travel", "word_count": 2500 },
+    { "title": "Home Office Essentials Edit", "target_keyword": "home office essentials", "pillar": "lifestyle", "word_count": 1500 },
+    { "title": "Sheet Pan Dinner Recipes", "target_keyword": "sheet pan dinner recipes", "pillar": "recipes", "word_count": 1500 },
+    { "title": "Old Money Style: A Guide", "target_keyword": "old money aesthetic style", "pillar": "style", "word_count": 2000 },
+    { "title": "Books for Spring Reading List", "target_keyword": "spring reading list 2026", "pillar": "lifestyle", "word_count": 1200 },
+    { "title": "Best Brunch Spots in NYC", "target_keyword": "best brunch nyc", "pillar": "travel", "word_count": 2000 }
+  ]
+}

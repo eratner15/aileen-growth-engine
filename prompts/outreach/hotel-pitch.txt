@@ -1,0 +1,18 @@
+Write a hotel partnership pitch email for AILEEN Magazine.
+
+HOTEL: {hotelName}
+LOCATION: {location}
+SEASON: {season}
+
+EMAIL STRUCTURE:
+- Subject line: "Media stay inquiry — AILEEN Magazine"
+- Greeting to the hotel team
+- One-sentence introduction of AILEEN Magazine
+- Why this specific hotel is a fit for editorial coverage
+- Brief portfolio mention (previous collaborations: The Benson Hotel, The Newbury Hotel, Salt Cottages, Asticou Inn — including 324K+ TikTok views)
+- What you provide: 1 editorial blog post (SEO-optimized, evergreen), 3-5 Instagram Stories with link stickers, 1 Instagram feed post, 2-3 Pinterest pins, inclusion in The AILEEN Letter newsletter
+- Polite ask for media stay discussion
+- Sign-off: Aileen Lavin, AILEEN Magazine, aileenlavin.com
+
+VOICE: Professional but warm. Not corporate, not fan-girly. Like emailing a peer.
+Keep under 150 words. Hotels get hundreds of these — yours must be concise.

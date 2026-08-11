@@ -296,6 +296,48 @@ program
     }
   });
 
+// ── seed-blueprint ────────────────────────────────────
+program
+  .command('seed-blueprint')
+  .description('Load the 60-post content plan from the Final Blueprint')
+  .action(() => {
+    console.log(chalk.bold('\n  Blueprint Content Seeder\n'));
+    try {
+      const fs = require('fs');
+      const path = require('path');
+      const db = require('./db');
+
+      const seedPath = path.join(__dirname, '..', 'seeds', 'blueprint-posts.json');
+      if (!fs.existsSync(seedPath)) {
+        console.error(chalk.red('  seeds/blueprint-posts.json not found.\n'));
+        process.exit(1);
+      }
+
+      const data = JSON.parse(fs.readFileSync(seedPath, 'utf8'));
+      const insert = db.prepare(`
+        INSERT OR IGNORE INTO content_calendar (title, slug, target_keyword, content_type, pillar, status, word_count, notes)
+        VALUES (?, ?, ?, ?, ?, 'planned', ?, ?)
+      `);
+
+      let count = 0;
+      for (const [phase, posts] of Object.entries(data)) {
+        for (const p of posts) {
+          const slug = (p.title || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+          const type = p.content_type || 'article';
+          insert.run(p.title, slug, p.target_keyword, type, p.pillar, p.word_count || 1500, p.notes || phase);
+          count++;
+        }
+      }
+
+      console.log(chalk.green(`  ${count} posts loaded into content calendar`));
+      console.log(chalk.dim('  Includes: 5 Phase 1 money posts + 42 daily posts (weeks 2-4)'));
+      console.log(chalk.dim('  Next step: Run "aileen write" to start drafting.\n'));
+    } catch (err) {
+      console.error(chalk.red(`  Error: ${err.message}\n`));
+      process.exit(1);
+    }
+  });
+
 // ── deploy ────────────────────────────────────────────
 program
   .command('deploy')

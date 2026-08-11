@@ -91,6 +91,13 @@ CREATE TABLE IF NOT EXISTS snapshots (
     created_at TEXT DEFAULT (datetime('now'))
 );
 
+-- Settings / integration configs
+CREATE TABLE IF NOT EXISTS settings (
+    key TEXT PRIMARY KEY,
+    value TEXT NOT NULL,
+    updated_at TEXT DEFAULT (datetime('now'))
+);
+
 CREATE INDEX IF NOT EXISTS idx_calendar_status ON content_calendar(status);
 CREATE INDEX IF NOT EXISTS idx_calendar_pillar ON content_calendar(pillar);
 CREATE INDEX IF NOT EXISTS idx_posts_refresh ON existing_posts(needs_refresh);

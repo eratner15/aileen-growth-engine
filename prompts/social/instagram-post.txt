@@ -1,0 +1,26 @@
+Create an Instagram post for this blog content.
+
+BLOG POST: {title}
+KEY POINTS: {keyPoints}
+
+CHOOSE ONE FORMAT:
+
+TYPE A — Pure Editorial Image:
+- Caption is one short, specific, true sentence
+- Examples: "Slow morning. Desk by 9:30." / "The table is set. Guests arrive at seven." / "Packing for Maine. Just the essentials."
+- No hashtags in caption
+- Provide 15-20 hashtags as first comment (5 broad 500K+, 10 medium 50K-500K, 5 niche under 50K)
+
+TYPE B — Magazine Cover Carousel:
+- Slide 1: Suggest cover image description + serif headline text (Playfair Display) + italic subline
+- Slides 2-8: Content slides with curated information from the blog post. One clear point per slide.
+- Final slide: "Read the full guide at aileenlavin.com" or "Link in bio for the complete list."
+- Caption: Opens with specific true sentence. Body is 2-3 sentences. Ends with "Save this for later" or "Link in bio."
+- Provide 15-20 hashtags as first comment
+
+VOICE: AILEEN Magazine — editorial, not influencer. Specific, not vague. Confident, not eager.
+
+HASHTAG RESEARCH: Provide 20 hashtags mixing:
+- 5 broad (500K+ posts)
+- 10 medium (50K-500K)
+- 5 niche (under 50K)

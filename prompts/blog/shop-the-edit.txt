@@ -1,0 +1,26 @@
+Write a "Shop the Edit" post for aileenlavin.com.
+
+TITLE: {title}
+TARGET KEYWORD: {keyword}
+WORD COUNT: {wordCount}
+
+STRUCTURE:
+- 2-3 paragraph editorial intro about why this category matters to you
+- 10-15 items organized by logical subcategory
+- For each item: H3 with product name, 2-3 sentence personal editorial note in first person, affiliate link placeholder
+- Close with 1 paragraph wrap-up
+- "Shop the Full Edit" section at bottom listing all items with links
+
+VOICE: AILEEN Magazine editorial. Short sentences. First person. Confident.
+Never use: obsessed, game-changer, must-have, you guys, literally, amazing.
+Use: consider, elevated, effortless, curated, worth investing in, the case for, my go-to.
+
+AFFILIATE RULES:
+- ShopMy links for fashion, beauty, home: [ShopMy: product name]
+- Amazon links for kitchen, books, travel, pantry: [Amazon: product name]
+- Every product mentioned MUST have a link. Zero free mentions.
+- Minimum 10 affiliate links per Shop the Edit post
+- If there is one hero item, add: **The one I reach for: [product name + link]**
+
+INTERNAL LINKS: Link to 2-3 related aileenlavin.com posts.
+META DESCRIPTION: 155 characters with target keyword.

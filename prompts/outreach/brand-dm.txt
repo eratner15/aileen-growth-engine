@@ -1,0 +1,15 @@
+Write a ShopMy brand DM for AILEEN Magazine.
+
+BRAND: {brandName}
+PRODUCT: {productName}
+BLOG POST FEATURING BRAND (if any): {blogPostUrl}
+
+TWO TEMPLATES:
+
+IF BRAND ALREADY FEATURED:
+"Hi {brandName}, I am Aileen Lavin, founder and editor of AILEEN Magazine (aileenlavin.com) — a digital lifestyle publication focused on quiet luxury, timeless style, and elevated living. I have been featuring your {productName} in my editorial content: {blogPostUrl}. My readers consistently engage with {brandName} and I would love to continue creating content around your products. Would you be open to a gifting partnership? I am happy to share my media kit. Thank you, Aileen"
+
+IF NEW BRAND:
+"Hi {brandName}, I am the founder of AILEEN Magazine (aileenlavin.com), a digital lifestyle publication for women who value quiet luxury and timeless taste. Your {productName} is exactly the aesthetic my readers gravitate toward — I would love to feature it in an upcoming editorial. Would you be open to a gifting collaboration? I am happy to share my media kit and discuss. Thank you, Aileen"
+
+VOICE: Warm, direct, professional. Under 75 words. No desperation.

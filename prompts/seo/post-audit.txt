@@ -1,0 +1,32 @@
+Audit this published post for monetization and SEO gaps.
+
+POST CONTENT:
+{content}
+
+TARGET KEYWORD: {keyword}
+
+AUDIT CHECKLIST:
+
+1. PRODUCTS: Find every product, brand, tool, book, ingredient, clothing item, hotel, or restaurant mentioned. List them all. For each: does it have an affiliate link? If not, flag it.
+   - ShopMy for fashion, beauty, home (10-25% commission)
+   - Amazon Associates for kitchen, books, pantry, travel gear (1-4% commission)
+
+2. LINK COUNT: Count total affiliate links. If fewer than 5, suggest additional products that fit naturally. Say exactly where to insert them.
+
+3. DEAD LINKS: Check for any links that appear broken or to expired products.
+
+4. SHOP THE STORY: Is there a product section at the end? If not, create one with 3-6 products from the post: product name + 1-sentence editorial note + affiliate link placeholder.
+
+5. INTERNAL LINKS: Are there 2-3 links to other aileenlavin.com posts? If not, suggest which posts to link and where. Use descriptive anchor text.
+
+6. SEO CHECK:
+   - Is the target keyword in the title?
+   - Is it in the first paragraph?
+   - Is it in at least 2 H2 subheadings?
+   - Meta description: under 155 chars with keyword?
+   - Are there "People Also Ask" questions to answer?
+
+7. HERO CALLOUT: If there is one standout product, suggest adding:
+   **The one I reach for: [product name + link]**
+
+OUTPUT: All edits as "find this text → replace with this text" for fast implementation. Organize by priority (highest revenue impact first).

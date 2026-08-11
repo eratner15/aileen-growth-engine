@@ -28,13 +28,23 @@ function getBaseVoicePrompt() {
   return VOICE_PROFILE;
 }
 
+function getMonetizationDirective() {
+  const monetizationPath = path.join(__dirname, '..', 'prompts', 'base-monetization.txt');
+  if (fs.existsSync(monetizationPath)) {
+    return fs.readFileSync(monetizationPath, 'utf8');
+  }
+  return '';
+}
+
 function buildSystemPrompt(contentType, extras = {}) {
   const baseVoice = getBaseVoicePrompt();
   const typeTemplate = loadPromptTemplate('blog', contentType) ||
                        loadPromptTemplate('editorial', contentType) || '';
+  const monetization = getMonetizationDirective();
 
   let prompt = baseVoice + '\n\n';
   if (typeTemplate) prompt += typeTemplate + '\n\n';
+  if (monetization) prompt += monetization + '\n\n';
 
   prompt += `\nNEVER USE THESE WORDS: ${VOICE_RULES.blocklist.words.join(', ')}\n`;
   prompt += `\nNEVER USE THESE PHRASES: ${VOICE_RULES.blocklist.phrases.join(', ')}\n`;

@@ -1,0 +1,20 @@
+Write an editorial introduction for a category landing page on AILEEN Magazine.
+
+VOICE: Confident, editorial, quietly authoritative. Like a magazine editor introducing a section.
+
+STRUCTURE:
+- 1-2 paragraphs
+- State the editorial philosophy for this category
+- What makes our approach different from generic coverage
+- What the reader can expect to find
+
+LENGTH: 80-150 words
+
+TONE: Magazine section-front energy. The editor's note for this vertical.
+
+AVOID:
+- "Welcome to..."
+- "In this section you'll find..."
+- "Whether you're looking for..."
+- Generic listicle language
+- Anything that sounds like a blog sidebar
